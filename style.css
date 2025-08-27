@@ -338,6 +338,10 @@
             .subtitulo-cardapio {
                 font-size: 2rem;
             }
+
+             .cardapio-img {
+                margin-left: 3px;
+            }
             
             .div-vide, .web-localizção {
                 height: 350px;
@@ -397,6 +401,10 @@
             .subtitulo-cardapio {
                 font-size: 1.8rem;
             }
+
+            .cardapio-img {
+                margin-left: 5px;
+            }
             
             .midias-locais {
                 gap: 20px;
@@ -439,7 +447,9 @@
             .div-vide, .web-localizção {
                 height: 250px;
             }
-            
+           .cardapio-img {
+                margin-left: 5px;
+            }
             .onde-estamos {
                 padding: 20px;
             }
@@ -471,6 +481,10 @@
                 width: 160px;
                 height: 45px;
                 font-size: 1.2rem;
+            }
+
+            .cardapio-img {
+                 margin-left: 5px;
             }
             
             .quem-somos, .titulo-cardapio, .h1-localização {
